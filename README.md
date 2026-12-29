@@ -19,3 +19,27 @@ A lightweight Node.js & Express backend that integrates with the Google Gemini A
    ```bash
    git clone <your-repo-url>
    cd first-llm-app
+
+2. **Install dependencies**
+   ```bash
+   npm install
+
+3. **Configure environment variables**
+   **GEMINI_API_KEY=**your_gemini_api_key
+   **PORT=**3000
+
+4. **Start the server**
+   ```bash
+   nodemon server.js
+
+## API Usage
+
+**Health Check**
+GET http://localhost:3000/api/health
+
+**Summarize a Support Ticket**
+POST http://localhost:3000/api/summarize
+
+## Demo / Output
+
+![Postmon API Response](./assets/first llm.png)
