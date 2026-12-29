@@ -42,4 +42,4 @@ POST http://localhost:3000/api/summarize
 
 ## Demo / Output
 
-![Postmon API Response](./assets/first llm.png)
+![Postmon API Response](./assets/first-llm.png)
